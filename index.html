@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erkan Yıldırım — Sağlıkta Dijital Dönüşüm ve Otomasyon</title>
+<meta name="description" content="Hastane teknik hizmetlerinde iş takibi, iş güvenliği, cihaz ve süreç otomasyonu projeleri.">
+<style>
+  :root { --zemin:#f6f4ef; --metin:#1d2a2e; --soluk:#5b6a6e; --vurgu:#0f6b5c; --kart:#fffdf8; --cizgi:#e2ddd2; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:17px/1.6 "Segoe UI", system-ui, sans-serif; background:var(--zemin); color:var(--metin); }
+  header { padding:4.5rem 1.5rem 3rem; max-width:62rem; margin:auto; }
+  .ust { color:var(--vurgu); font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:.8rem; }
+  h1 { font-size:clamp(2.2rem,5vw,3.4rem); line-height:1.1; margin:.4rem 0 1rem; }
+  header p { max-width:40rem; color:var(--soluk); font-size:1.1rem; margin:0; }
+  main { max-width:62rem; margin:auto; padding:0 1.5rem 4rem; }
+  h2 { font-size:1.1rem; border-top:2px solid var(--metin); padding-top:.8rem; margin:0 0 1.5rem; }
+  .izgara { display:grid; grid-template-columns:repeat(auto-fill,minmax(17rem,1fr)); gap:1rem; }
+  article { background:var(--kart); border:1px solid var(--cizgi); border-radius:10px; padding:1.2rem 1.3rem; }
+  article h3 { margin:0 0 .5rem; font-size:1.05rem; color:var(--vurgu); }
+  article p { margin:0 0 .8rem; font-size:.95rem; color:var(--soluk); }
+  .etiket { list-style:none; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:.35rem; }
+  .etiket li { font-size:.75rem; border:1px solid var(--cizgi); border-radius:99px; padding:.1rem .6rem; }
+  footer { max-width:62rem; margin:auto; padding:2rem 1.5rem 3rem; color:var(--soluk); font-size:.9rem; border-top:1px solid var(--cizgi); }
+  a { color:var(--vurgu); }
+</style>
+</head>
+<body>
+  <header>
+    <div class="ust">Sağlıkta dijital dönüşüm</div>
+    <h1>Erkan Yıldırım</h1>
+    <p>Bir üniversite hastanesinin teknik hizmetlerinde, günlük işleri kolaylaştıran yazılımlar ve otomasyonlar geliştiriyorum: arıza ve iş takibi, iş sağlığı ve güvenliği, cihaz ve cerrahi set takibi, raporlama.</p>
+  </header>
+  <main>
+    <h2>Projeler</h2>
+    <div class="izgara">
+      <article>
+        <h3>Teknik Servis İş Takip Sistemi (TSS)</h3>
+        <p>Hastanenin teknik hizmetlerine gelen tüm arıza ve iş taleplerini tek ekranda toplayan, teknisyenin telefonundan uygulama gibi açılan (PWA) iş takip sistemi. Talep açılır, ilgili ekibe atanır, teknisyen işi telefondan alır ve kapanış notuyla tamamlar; talep sahibi takip numarasıyla durumu izleyebilir.</p>
+        <ul class="etiket"><li>Node.js</li><li>MySQL</li><li>PWA</li><li>Web Push bildirimleri</li></ul>
+      </article>
+      <article>
+        <h3>Karekodla arıza bildirimi</h3>
+        <p>Hastanedeki birimlere ve medikal gaz birimlerine asılan karekodlar sayesinde personel, telefonunun kamerasıyla okutup birkaç saniyede arıza bildirebiliyor. Bildirimin nereden geldiği otomatik biliniyor, telefonla tarif etme derdi bitiyor.</p>
+        <ul class="etiket"><li>Karekod</li><li>PWA</li><li>Node.js</li></ul>
+      </article>
+      <article>
+        <h3>Hastane bilgi sisteminden karekodsuz iş talebi</h3>
+        <p>Karekod okutamayan ya da masa başında çalışan personel için, hastane bilgi yönetim sistemi (HBYS) üzerinden doğrudan teknik servise iş talebi açılabilen bir yol eklendi. Talep otomatik olarak iş takip sistemine düşüyor.</p>
+        <ul class="etiket"><li>HBYS entegrasyonu</li><li>Node.js</li></ul>
+      </article>
+      <article>
+        <h3>Sabah İş Analizi</h3>
+        <p>Her sabah 06:00&#x27;da açık işler kural tabanlı olarak analiz ediliyor: geciken, tekrarlayan (kronik) arızalar ve en çok arıza üreten bölgeler çıkarılıyor; özet WhatsApp&#x27;tan ve PDF rapor olarak yöneticilere gidiyor. Bölge bazında arıza türü ısı tablosu, bakım planlamasına yön veriyor.</p>
+        <ul class="etiket"><li>Kural tabanlı analiz</li><li>WhatsApp otomasyonu</li><li>PDF raporlama</li><li>cron</li></ul>
+      </article>
+      <article>
+        <h3>Biriken işlerin güvenli toplu kapatılması</h3>
+        <p>Yıllar içinde sistemde açık kalmış eski işler, geri alınabilir şekilde kayıt altına alınarak toplu kapatıldı. Böylece açık iş listesi gerçeği yansıtır hale geldi ve raporlar anlamlı oldu.</p>
+        <ul class="etiket"><li>SQL</li><li>Veri temizliği</li></ul>
+      </article>
+      <article>
+        <h3>Teknik nöbet modülü</h3>
+        <p>Teknik personelin nöbet listeleri Excel&#x27;den yükleniyor, sistem işçi ve memur için farklı nöbet sürelerini otomatik hesaplıyor ve resmî liste düzeninde PNG, Word ve PDF çıktısı üretiyor. Elle hazırlanan listelerdeki hata ve zaman kaybı ortadan kalktı.</p>
+        <ul class="etiket"><li>Excel içe aktarma</li><li>Word/PDF üretimi</li><li>Node.js</li></ul>
+      </article>
+      <article>
+        <h3>Birim raporu ve ekip skoru</h3>
+        <p>Hangi birimden ne kadar iş geldiği, ne kadarının tamamlandığı ve ortalama kapanış süresi birim bazında raporlanıyor. Ekip olarak yapılan işlerde her üyenin katkısı adil biçimde sayılıyor; teknisyen kendisine atanan işleri tek ekranda görüyor.</p>
+        <ul class="etiket"><li>Raporlama</li><li>Veri analizi</li></ul>
+      </article>
+      <article>
+        <h3>Dijital İSG ortam gözetim formu (internetsiz de çalışıyor)</h3>
+        <p>İş sağlığı ve güvenliği uzmanlarının kâğıt üzerinde doldurduğu ortam gözetim formu dijitale taşındı. Atölyede internet olmasa bile form telefonda dolduruluyor, fotoğraf eklenebiliyor; bağlantı gelince otomatik gönderiliyor. Tespit edilen eksikler doğrudan teknik servise iş emri olarak düşüyor.</p>
+        <ul class="etiket"><li>PWA</li><li>Service Worker</li><li>Çevrimdışı kuyruk</li><li>İş emri entegrasyonu</li></ul>
+      </article>
+      <article>
+        <h3>KKD zimmet takibi ve 5x5 risk değerlendirmesi</h3>
+        <p>Kişisel koruyucu donanım zimmetleri tüm personel için dijital olarak tutuluyor, Excel şablonuyla toplu yükleme yapılabiliyor. 5x5 risk değerlendirme ekranı yenilenerek telefondan da kolay kullanılır hale geldi.</p>
+        <ul class="etiket"><li>İSG yazılımı</li><li>Excel içe aktarma</li><li>Mobil uyumlu arayüz</li></ul>
+      </article>
+      <article>
+        <h3>Cihaz Takip Sistemi (CTS)</h3>
+        <p>Hastanedeki cihazların envanteri, arızaları ve arıza atamaları tek sistemde takip ediliyor. Rol tabanlı yetkilendirme, birim bazlı görünüm ve istatistik ekranlarıyla hangi cihazın ne sıklıkla arızalandığı görülebiliyor.</p>
+        <ul class="etiket"><li>Node.js</li><li>Rol tabanlı yetki</li><li>İstatistik</li></ul>
+      </article>
+      <article>
+        <h3>Cerrahi Set Takip Sistemi (CSTS)</h3>
+        <p>Ameliyathane ile sterilizasyon ünitesi arasında dolaşan cerrahi setlerin yıkama, paketleme, sterilizasyon ve kullanım adımları takip ediliyor. Her setin nerede ve hangi aşamada olduğu anlık görülüyor; internet kesilse bile kayıtlar cihazda bekleyip sonra gönderiliyor.</p>
+        <ul class="etiket"><li>Next.js</li><li>Prisma</li><li>PWA</li><li>Çevrimdışı çalışma</li></ul>
+      </article>
+      <article>
+        <h3>Sosyal Market yönetim sistemi</h3>
+        <p>İhtiyaç sahiplerine destek veren sosyal marketin bağış kabulü, stok ve dağıtımı dijital ortamda yönetiliyor. Bağış tutanakları otomatik hazırlanıyor, irsaliyeler okunarak stoka işleniyor, yönetime anlık rapor sunuluyor.</p>
+        <ul class="etiket"><li>Node.js</li><li>MySQL</li><li>Belge okuma</li><li>Raporlama</li></ul>
+      </article>
+      <article>
+        <h3>Enerji ve kompresör izleme</h3>
+        <p>Medikal hava kompresörlerinin gerçek zamanlı verileri SCADA&#x27;dan okunarak izleniyor; elektrik sayaçlarının saatlik tüketim verisi ve kesinti alarmlarıyla enerji takibi planlanıyor. Amaç, arızayı oluşmadan görmek ve tüketimi ölçülebilir kılmak.</p>
+        <ul class="etiket"><li>SCADA</li><li>OSOS sayaç verisi</li><li>Alarm</li></ul>
+      </article>
+      <article>
+        <h3>İş sonrası memnuniyet ve geri bildirim</h3>
+        <p>Tamamlanan her iş için talep sahibinden memnuniyet puanı ve yorum alınıyor; teknik ekip yorumlara sistem üzerinden yanıt verebiliyor. Geciken işler ve memnuniyet eğilimi düzenli izleniyor.</p>
+        <ul class="etiket"><li>Geri bildirim</li><li>Bildirimler</li></ul>
+      </article>
+      <article>
+        <h3>Sınava hazırlık Telegram botu</h3>
+        <p>Unvan değişikliği sınavına hazırlık için her akşam 20:00&#x27;de Telegram&#x27;a otomatik test soruları gönderen bir bot. Sunucu gerektirmeden GitHub Actions üzerinde çalışıyor, çıkmış sorulardan oluşan bir banka kullanıyor.</p>
+        <ul class="etiket"><li>Python</li><li>Telegram Bot API</li><li>GitHub Actions</li></ul>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <a href="https://github.com/erkan7468">GitHub</a>
+  </footer>
+</body>
+</html>
