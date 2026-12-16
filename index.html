@@ -36,7 +36,7 @@
     <div class="izgara">
       <article>
         <h3>Teknik Servis İş Takip Sistemi (TSS)</h3>
-        <p>Hastanenin teknik hizmetlerine gelen tüm arıza ve iş taleplerini tek ekranda toplayan, teknisyenin telefonundan uygulama gibi açılan (PWA) iş takip sistemi. Talep açılır, ilgili ekibe atanır, teknisyen işi telefondan alır ve kapanış notuyla tamamlar; talep sahibi takip numarasıyla durumu izleyebilir.</p>
+        <p>Hastanenin teknik hizmetlerine gelen tüm arıza ve iş taleplerini tek ekranda toplayan, teknisyenin telefonundan uygulama gibi açılan (PWA) iş takip sistemi. Talep açılır, ilgili ekibe atanır, teknisyen işi telefondan alır ve kapanış notuyla tamamlar; talep sahibi takip numarasıyla durumu izleyebilir. Sistem iş kayıtlarından arıza analizi, raporlar ve maliyet hesapları da üretiyor.</p>
         <ul class="etiket"><li>Node.js</li><li>MySQL</li><li>PWA</li><li>Web Push bildirimleri</li></ul>
       </article>
       <article>
@@ -45,9 +45,19 @@
         <ul class="etiket"><li>Karekod</li><li>PWA</li><li>Node.js</li></ul>
       </article>
       <article>
-        <h3>Hastane bilgi sisteminden karekodsuz iş talebi</h3>
-        <p>Karekod okutamayan ya da masa başında çalışan personel için, hastane bilgi yönetim sistemi (HBYS) üzerinden doğrudan teknik servise iş talebi açılabilen bir yol eklendi. Talep otomatik olarak iş takip sistemine düşüyor.</p>
-        <ul class="etiket"><li>HBYS entegrasyonu</li><li>Node.js</li></ul>
+        <h3>THS: iş talebinden arıza analizine ve maliyete</h3>
+        <p>THS yalnızca iş talebi açılan bir ekran değil. Karekodla ya da hastane bilgi yönetim sisteminden (HBYS) gelen her talep ilgili ekibe düşüyor; ardından aynı sistem arızaları analiz ediyor: hangi bölgede hangi tür arızanın sık yaşandığını, tekrarlayan (kronik) arızaları ve geciken işleri çıkarıyor. Bu analizlerden gelecek tamiratlar ve bakım planlaması için raporlar üretiyor, yapılan işlerin malzeme ve diğer giderlerinden maliyet hesaplıyor.</p>
+        <ul class="etiket"><li>HBYS entegrasyonu</li><li>Arıza analizi</li><li>Raporlama</li><li>Maliyet hesabı</li><li>Node.js</li></ul>
+      </article>
+      <article>
+        <h3>Arıza analizinden gelecek tamirat ve bakım planlamasına</h3>
+        <p>THS&#x27;de biriken iş kayıtları kural tabanlı olarak inceleniyor: arızalar türüne ve bölgesine göre gruplanıyor, aynı yerde sık tekrarlayan arızalar kronik olarak işaretleniyor ve her biri için öneri üretiliyor (bakım planına alma, yenileme, açık işleri birleştirme). Bölge ve arıza türü ısı tablosu, gelecek tamiratların ve periyodik bakımın nereye yoğunlaşması gerektiğini gösteriyor; sonuçlar yöneticilere PDF rapor olarak gidiyor.</p>
+        <ul class="etiket"><li>Kural tabanlı analiz</li><li>Isı tablosu</li><li>PDF raporlama</li><li>Önleyici bakım</li></ul>
+      </article>
+      <article>
+        <h3>Teknik serviste maliyet hesaplama</h3>
+        <p>Teknik ekibin kendi imkânlarıyla yaptığı iş ve üretimlerde malzeme ve diğer giderler sisteme giriliyor; THS maliyeti hesaplıyor ve aynı işin piyasa değeriyle karşılaştırıyor. Kayıtlar şef onayından geçmeden hesaba katılmıyor; böylece birimin kuruma sağladığı tasarruf ölçülebilir hale geliyor.</p>
+        <ul class="etiket"><li>Maliyet analizi</li><li>Onay akışı</li><li>Raporlama</li></ul>
       </article>
       <article>
         <h3>Sabah İş Analizi</h3>
